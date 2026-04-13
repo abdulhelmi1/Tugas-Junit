@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Expense Tracker</string>
+    <string name="total_balance">Total Saldo: %1$d</string>
+    <string name="total_category">Total kategori %1$s: %2$d</string>
+    <string name="total_category_empty">Total kategori: isi kolom kategori untuk melihat total</string>
+    <string name="no_transaction">Belum ada transaksi</string>
+    <string name="add_success">Transaksi berhasil ditambahkan</string>
+    <string name="invalid_amount">Nominal harus berupa angka valid</string>
+
+    <string-array name="filter_options">
+        <item>Semua</item>
+        <item>Pemasukan</item>
+        <item>Pengeluaran</item>
+    </string-array>
+</resources>
